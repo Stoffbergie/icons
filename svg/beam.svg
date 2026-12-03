@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<title>beam</title>
+<defs><linearGradient id="beam-bg" x1="0" y1="0" x2="0" y2="512" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2d2e34"/><stop offset="1" stop-color="#0f0f12"/></linearGradient>
+<linearGradient id="beam-rim" x1="0" y1="0" x2="0" y2="512" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity=".34"/><stop offset=".5" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity=".08"/></linearGradient>
+<linearGradient id="beam-w" x1="0" y1="110" x2="0" y2="402" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#bfc4cf"/></linearGradient>
+<linearGradient id="beam-a" x1="0" y1="110" x2="0" y2="402" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#a9baec"/><stop offset="1" stop-color="#7b90cf"/></linearGradient></defs>
+<rect width="512" height="512" rx="116" fill="url(#beam-bg)"/>
+<rect x="4" y="4" width="504" height="504" rx="112" fill="none" stroke="url(#beam-rim)" stroke-width="8"/>
+<circle cx="154" cy="358" r="44" fill="url(#beam-a)"/>
+<path d="M232.0 358.0L390.0 358.0A236 236 0 0 0 154.0 122.0L154.0 280.0A78 78 0 0 1 232.0 358.0Z" fill="url(#beam-w)" stroke="url(#beam-w)" stroke-width="16" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<title>keep</title>
+<defs><linearGradient id="keep-bg" x1="0" y1="0" x2="0" y2="512" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2d2e34"/><stop offset="1" stop-color="#0f0f12"/></linearGradient>
+<linearGradient id="keep-rim" x1="0" y1="0" x2="0" y2="512" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity=".34"/><stop offset=".5" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity=".08"/></linearGradient>
+<linearGradient id="keep-w" x1="0" y1="110" x2="0" y2="402" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#bfc4cf"/></linearGradient>
+<linearGradient id="keep-a" x1="0" y1="110" x2="0" y2="402" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#a9baec"/><stop offset="1" stop-color="#7b90cf"/></linearGradient></defs>
+<rect width="512" height="512" rx="116" fill="url(#keep-bg)"/>
+<rect x="4" y="4" width="504" height="504" rx="112" fill="none" stroke="url(#keep-rim)" stroke-width="8"/>
+<defs><mask id="keep-m" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#fff"/><path d="M194 100V286A62 62 0 0 0 318 286V100Z" fill="#000"/></mask></defs>
+<rect x="134" y="134" width="244" height="244" rx="40" fill="url(#keep-w)" mask="url(#keep-m)"/>
+<circle cx="256" cy="284" r="40" fill="url(#keep-a)"/>
+</svg>

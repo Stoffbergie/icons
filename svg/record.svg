@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<title>record</title>
+<defs><linearGradient id="record-bg" x1="0" y1="0" x2="0" y2="512" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2d2e34"/><stop offset="1" stop-color="#0f0f12"/></linearGradient>
+<linearGradient id="record-rim" x1="0" y1="0" x2="0" y2="512" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity=".34"/><stop offset=".5" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity=".08"/></linearGradient>
+<linearGradient id="record-w" x1="0" y1="110" x2="0" y2="402" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#bfc4cf"/></linearGradient>
+<linearGradient id="record-a" x1="0" y1="110" x2="0" y2="402" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#a9baec"/><stop offset="1" stop-color="#7b90cf"/></linearGradient></defs>
+<rect width="512" height="512" rx="116" fill="url(#record-bg)"/>
+<rect x="4" y="4" width="504" height="504" rx="112" fill="none" stroke="url(#record-rim)" stroke-width="8"/>
+<defs><clipPath id="record-c"><circle cx="256" cy="256" r="138"/></clipPath></defs>
+<g clip-path="url(#record-c)"><rect x="100" y="100" width="138" height="312" fill="url(#record-w)"/><rect x="262" y="100" width="64" height="312" fill="url(#record-a)"/><rect x="350" y="100" width="60" height="312" fill="url(#record-w)"/></g>
+</svg>

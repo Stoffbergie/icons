@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<title>maildust</title>
+<defs><linearGradient id="maildust-bg" x1="0" y1="0" x2="0" y2="512" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2d2e34"/><stop offset="1" stop-color="#0f0f12"/></linearGradient>
+<linearGradient id="maildust-rim" x1="0" y1="0" x2="0" y2="512" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity=".34"/><stop offset=".5" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity=".08"/></linearGradient>
+<linearGradient id="maildust-w" x1="0" y1="110" x2="0" y2="402" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#bfc4cf"/></linearGradient>
+<linearGradient id="maildust-a" x1="0" y1="110" x2="0" y2="402" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#a9baec"/><stop offset="1" stop-color="#7b90cf"/></linearGradient></defs>
+<rect width="512" height="512" rx="116" fill="url(#maildust-bg)"/>
+<rect x="4" y="4" width="504" height="504" rx="112" fill="none" stroke="url(#maildust-rim)" stroke-width="8"/>
+<defs><mask id="maildust-m" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#fff"/><path d="M96 140L256 264L416 140" fill="none" stroke="#000" stroke-width="22" stroke-linejoin="round"/><circle cx="256" cy="492" r="202" fill="#000"/></mask><clipPath id="maildust-c"><rect x="116" y="156" width="280" height="200" rx="38"/></clipPath></defs>
+<rect x="116" y="156" width="280" height="200" rx="38" fill="url(#maildust-w)" mask="url(#maildust-m)"/>
+<circle cx="256" cy="492" r="180" fill="url(#maildust-a)" clip-path="url(#maildust-c)"/>
+</svg>
