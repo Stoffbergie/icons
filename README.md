@@ -53,6 +53,6 @@ Every icon is the same container holding one constructed mark in two colours.
 
 ## Using an icon in a project
 
-- **Web:** `favicon.svg` is the SVG as is, `apple-touch-icon.png` is 180px and `favicon.ico` holds 16–256px layers, all full bleed.
+- **Web:** `favicon.svg` is the SVG as is, `apple-touch-icon.png` is 180px and `favicon.ico` holds 16, 32 and 48px layers, all full bleed.
 - **macOS app icons** (`icon.png`, `.icns`): draw the icon at 824px centred on a transparent 1024px canvas, the standard macOS grid, then build the `.icns` with `iconutil`.
 - Keep the `<title>` in the SVG; lint rules such as Biome's `noSvgWithoutTitle` require it.
