@@ -73,10 +73,16 @@ def maildust(n):
 <rect x="116" y="156" width="280" height="200" rx="38" fill="{W(n)}" mask="url(#{n}-m)"/>
 <circle cx="256" cy="492" r="180" fill="{A(n)}" clip-path="url(#{n}-c)"/>'''
 
+MARK_SCALE = {'maildust': 1.2}
+
 icons = [('tailview',tailview),('strus',strus),('sysprompt',sysprompt),('keep',keep),('reach',reach),('record',record),('better-teams',better_teams),('project-zap',project_zap),('beam',beam),('hook',hook),('site',site),('maildust',maildust)]
 inner = {}
 for name, f in icons:
-    body = f'<defs>{defs(name)}</defs>\n{box(name)}\n{f(name)}'
+    mark = f(name)
+    if name in MARK_SCALE:
+        scale = MARK_SCALE[name]
+        mark = f'<g transform="translate(256 256) scale({scale}) translate(-256 -256)">{mark}</g>'
+    body = f'<defs>{defs(name)}</defs>\n{box(name)}\n{mark}'
     inner[name] = body
     open(f'{D}/svg/{name}.svg','w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">\n<title>{name}</title>\n{body}\n</svg>\n')
     subprocess.run(['rsvg-convert','-w','512','-h','512',f'{D}/svg/{name}.svg','-o',f'{D}/png/{name}.png'],check=True)
