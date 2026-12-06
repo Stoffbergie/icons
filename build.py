@@ -74,7 +74,7 @@ def maildust(n):
 <circle cx="256" cy="492" r="180" fill="{A(n)}" clip-path="url(#{n}-c)"/>'''
 
 def cosmosql(n):
-    return f'''<defs><mask id="{n}-m" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#fff"/><g stroke="#000" stroke-width="22"><line x1="211" y1="100" x2="211" y2="412"/><line x1="301" y1="100" x2="301" y2="412"/><line x1="100" y1="211" x2="412" y2="211"/><line x1="100" y1="301" x2="412" y2="301"/></g></mask><clipPath id="{n}-c"><rect x="301" y="211" width="111" height="90"/></clipPath></defs>
+    return f'''<defs><mask id="{n}-m" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#fff"/><g stroke="#000" stroke-width="22"><line x1="100" y1="211" x2="412" y2="211"/><line x1="100" y1="301" x2="412" y2="301"/><line x1="226" y1="100" x2="226" y2="211"/><line x1="301" y1="211" x2="301" y2="301"/><line x1="196" y1="301" x2="196" y2="412"/></g></mask><clipPath id="{n}-c"><rect x="301" y="211" width="111" height="90"/></clipPath></defs>
 <rect x="120" y="120" width="272" height="272" rx="44" fill="{W(n)}" mask="url(#{n}-m)"/>
 <g clip-path="url(#{n}-c)"><rect x="120" y="120" width="272" height="272" rx="44" fill="{A(n)}" mask="url(#{n}-m)"/></g>'''
 

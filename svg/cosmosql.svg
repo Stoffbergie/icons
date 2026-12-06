@@ -6,7 +6,7 @@
 <linearGradient id="cosmosql-a" x1="0" y1="110" x2="0" y2="402" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#a9baec"/><stop offset="1" stop-color="#7b90cf"/></linearGradient></defs>
 <rect width="512" height="512" rx="116" fill="url(#cosmosql-bg)"/>
 <rect x="4" y="4" width="504" height="504" rx="112" fill="none" stroke="url(#cosmosql-rim)" stroke-width="8"/>
-<defs><mask id="cosmosql-m" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#fff"/><g stroke="#000" stroke-width="22"><line x1="211" y1="100" x2="211" y2="412"/><line x1="301" y1="100" x2="301" y2="412"/><line x1="100" y1="211" x2="412" y2="211"/><line x1="100" y1="301" x2="412" y2="301"/></g></mask><clipPath id="cosmosql-c"><rect x="301" y="211" width="111" height="90"/></clipPath></defs>
+<defs><mask id="cosmosql-m" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#fff"/><g stroke="#000" stroke-width="22"><line x1="100" y1="211" x2="412" y2="211"/><line x1="100" y1="301" x2="412" y2="301"/><line x1="226" y1="100" x2="226" y2="211"/><line x1="301" y1="211" x2="301" y2="301"/><line x1="196" y1="301" x2="196" y2="412"/></g></mask><clipPath id="cosmosql-c"><rect x="301" y="211" width="111" height="90"/></clipPath></defs>
 <rect x="120" y="120" width="272" height="272" rx="44" fill="url(#cosmosql-w)" mask="url(#cosmosql-m)"/>
 <g clip-path="url(#cosmosql-c)"><rect x="120" y="120" width="272" height="272" rx="44" fill="url(#cosmosql-a)" mask="url(#cosmosql-m)"/></g>
 </svg>

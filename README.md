@@ -43,7 +43,7 @@ Every icon is the same container holding one constructed mark in two colours.
 | hook | A U-turn: the request comes in along the top and goes back out | the dot |
 | site | The dot over a flat isometric tile: a thing placed on a plot | the dot |
 | maildust | A solid envelope with the flap cut out and a dome under it | the dome |
-| cosmosql | A slab cut into a three-by-three grid: a container split into partitions | the partition cell |
+| cosmosql | A slab cut into rows of uneven partitions: one container, split by key | the partition cell |
 | icons | The container itself, holding the dot: one mark in one box | the dot |
 
 ## Adding an icon
