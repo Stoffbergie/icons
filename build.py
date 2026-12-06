@@ -73,9 +73,18 @@ def maildust(n):
 <rect x="116" y="156" width="280" height="200" rx="38" fill="{W(n)}" mask="url(#{n}-m)"/>
 <circle cx="256" cy="492" r="180" fill="{A(n)}" clip-path="url(#{n}-c)"/>'''
 
+def cosmosql(n):
+    return f'''<defs><mask id="{n}-m" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#fff"/><g stroke="#000" stroke-width="22"><line x1="211" y1="100" x2="211" y2="412"/><line x1="301" y1="100" x2="301" y2="412"/><line x1="100" y1="211" x2="412" y2="211"/><line x1="100" y1="301" x2="412" y2="301"/></g></mask><clipPath id="{n}-c"><rect x="301" y="211" width="111" height="90"/></clipPath></defs>
+<rect x="120" y="120" width="272" height="272" rx="44" fill="{W(n)}" mask="url(#{n}-m)"/>
+<g clip-path="url(#{n}-c)"><rect x="120" y="120" width="272" height="272" rx="44" fill="{A(n)}" mask="url(#{n}-m)"/></g>'''
+
+def icons_set(n):
+    return f'''<rect x="150" y="150" width="212" height="212" rx="52" fill="none" stroke="{W(n)}" stroke-width="44"/>
+<circle cx="256" cy="256" r="46" fill="{A(n)}"/>'''
+
 MARK_SCALE = {'maildust': 1.2}
 
-icons = [('tailview',tailview),('strus',strus),('sysprompt',sysprompt),('keep',keep),('reach',reach),('record',record),('better-teams',better_teams),('project-zap',project_zap),('beam',beam),('hook',hook),('site',site),('maildust',maildust)]
+icons = [('tailview',tailview),('strus',strus),('sysprompt',sysprompt),('keep',keep),('reach',reach),('record',record),('better-teams',better_teams),('project-zap',project_zap),('beam',beam),('hook',hook),('site',site),('maildust',maildust),('cosmosql',cosmosql),('icons',icons_set)]
 inner = {}
 for name, f in icons:
     mark = f(name)
@@ -88,7 +97,7 @@ for name, f in icons:
     subprocess.run(['rsvg-convert','-w','512','-h','512',f'{D}/svg/{name}.svg','-o',f'{D}/png/{name}.png'],check=True)
 
 pad, cell = 40, 132
-Wd = pad*2 + cell*12
+Wd = pad*2 + cell*len(icons)
 strip = 96 + 34 + 30 + 40 + 26 + 20 + 2*pad
 out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{Wd}" height="{strip*2}" viewBox="0 0 {Wd} {strip*2}">']
 for si, (bg, fg) in enumerate([('#ffffff','#1f2328'),('#0d1117','#e6edf3')]):
